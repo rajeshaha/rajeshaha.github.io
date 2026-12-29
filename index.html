@@ -18,17 +18,18 @@ a{color:#7db4ff}
 header{position:sticky;top:0;z-index:50;background:rgba(7,20,38,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:16px}
 .logo{font-family:Georgia,serif;font-size:24px;font-weight:700;color:#fff;text-decoration:none}
-.links{display:flex;gap:26px;align-items:center}
+.links{display:flex;gap:24px;align-items:center}
 .links a{text-decoration:none;color:var(--muted);font-size:15px}
 .links a:hover{color:#fff}
 .btn{display:inline-block;background:var(--accent);color:#fff!important;text-decoration:none;padding:16px 30px;border-radius:12px;font-weight:800;text-align:center;box-shadow:0 12px 32px rgba(47,123,255,.35)}
 .btn:hover{background:var(--accent2)}
 .btn.small{padding:11px 18px;font-size:15px;border-radius:10px}
 .micro{font-size:14px;color:var(--muted);margin-top:14px}
+.proof{margin-top:26px;padding-top:22px;border-top:1px solid var(--line);font-weight:700;color:#fff;font-size:15px}
 section{padding:92px 0}
 .eyebrow{letter-spacing:.16em;font-size:13px;font-weight:800;color:#7db4ff;text-transform:uppercase;margin-bottom:18px}
 h1,h2{font-family:Georgia,serif;color:#fff;line-height:1.12}
-h1{font-size:clamp(42px,6vw,70px);margin-bottom:24px}
+h1{font-size:clamp(40px,5.5vw,64px);margin-bottom:24px}
 h2{font-size:clamp(34px,4.5vw,50px);margin-bottom:24px}
 h3{color:#fff;font-size:22px;margin-bottom:10px}
 p{margin-bottom:18px}
@@ -40,9 +41,16 @@ video{width:100%;border-radius:18px;background:#000;display:block;border:1px sol
 .cards2{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:28px 0}
 .card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:18px;padding:30px}
 .card .num{font-size:38px;font-family:Georgia,serif;color:var(--gold);margin-bottom:14px}
+.stars{color:var(--gold);letter-spacing:2px;margin-bottom:12px}
+.tname{font-weight:800;color:#fff}
+.tmeta{font-size:14px;color:var(--muted)}
+.verified{display:inline-block;background:#064e3b;color:#a7f3d0;font-size:12px;font-weight:800;padding:4px 9px;border-radius:999px;margin-top:12px}
 ul,ol{margin:0 0 22px 22px}
 li{margin-bottom:12px}
 .panel{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:20px;padding:40px}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:16px;overflow:hidden;margin-top:30px}
+th,td{padding:18px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#0a1e3a;color:#fff}
 .vpart{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:38px}
 .vcard{background:linear-gradient(180deg,#173a68,var(--card));border:1px solid #28508a;border-radius:18px;padding:26px 20px;text-align:center}
 .vcard .letter{width:58px;height:58px;margin:0 auto 16px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--accent);color:#fff;font-family:Georgia,serif;font-size:28px;font-weight:700}
@@ -62,9 +70,9 @@ footer{padding:38px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 <div class="wrap nav">
 <a class="logo" href="#">Rajesh Hari</a>
 <nav class="links">
-<a href="#problem">The Problem</a>
 <a href="#vpart">VPART™ Method</a>
 <a href="#program">Program</a>
+<a href="#results">Results</a>
 <a href="#call">The Call</a>
 <a href="#about">About</a>
 <a href="#faq">FAQ</a>
@@ -77,11 +85,11 @@ footer{padding:38px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 <div class="wrap grid">
 <div>
 <div class="eyebrow">For Passed-Over Senior Managers</div>
-<h1>Become the voice leadership <span class="gold">trusts</span> in the room.</h1>
+<h1>You avoid one boardroom conversation, and it's costing you the <span class="gold">Director chair.</span></h1>
 <p class="lead">I help passed-over Senior Managers become Directors in 12 months through the VPART™ Method, becoming the voice leadership trusts in the room.</p>
-<p>Through the Director Strategy Call, we will identify exactly what is blocking your promotion, and what you must change first.</p>
 <a class="btn" href="https://rzp.io/rzp/IpNqhZH">Pay ₹3,000 &amp; Book My Call</a>
 <div class="micro">60 minutes · Zoom · Private 1:1 consultancy</div>
+<div class="proof">B.Tech, IIT-Varanasi &nbsp;|&nbsp; Ex-VP, Accenture &nbsp;|&nbsp; Guiding Star Award &nbsp;|&nbsp; Author, <em>Aspire: The Will to Victory</em></div>
 </div>
 <div>
 <video controls playsinline poster="Rajesh.png"><source src="vsl.mp4" type="video/mp4"></video>
@@ -93,10 +101,31 @@ footer{padding:38px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 <section id="problem">
 <div class="wrap narrow">
 <div class="eyebrow">The Real Problem</div>
-<h2>You are not passed over because of your work.</h2>
-<p class="lead">Your delivery is strong. Your team respects you. Your results speak.</p>
-<p>But in the room where promotion decisions are made, leadership does not yet see a Director. They see a dependable Senior Manager who executes well.</p>
-<p>That perception gap is the problem. It does not change by working harder. It changes when you think, speak and show up the way Directors do, before you get the title.</p>
+<h2>You are not stuck because you cannot deliver.</h2>
+<p>You are stuck because, at Director level, delivery is assumed. What gets decided in the room is different:</p>
+<ul>
+<li>You prepare the numbers, but someone else leads the CFO conversation.</li>
+<li>You are trusted to execute, but not yet trusted to own the P&amp;L.</li>
+<li>Your manager praises your work, but no sponsor is naming you for the next Director role.</li>
+<li>A peer with less depth, but more presence, is being positioned ahead of you.</li>
+<li>You know the conversation you need to have. You keep postponing it.</li>
+</ul>
+<p><strong style="color:#fff">Another appraisal cycle like this does not make you more ready. It makes you easier to overlook.</strong></p>
+<a class="btn" href="https://rzp.io/rzp/IpNqhZH">Pay ₹3,000 &amp; Book My Call</a>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<h2 class="center">From Senior Manager who delivers, to Director who owns.</h2>
+<table>
+<tr><th>Now</th><th>Director-Level</th></tr>
+<tr><td>Avoiding difficult boardroom conversations</td><td>Leading them with a clear point of view</td></tr>
+<tr><td>Seen as a reliable executor</td><td>Seen as a P&amp;L owner</td></tr>
+<tr><td>Waiting to be noticed</td><td>Building a sponsored succession case</td></tr>
+<tr><td>Reacting to senior stakeholders</td><td>Influencing the decision before the meeting</td></tr>
+<tr><td>Hoping the next cycle is different</td><td>Working to a dated Directorship plan</td></tr>
+</table>
 </div>
 </section>
 
@@ -105,7 +134,7 @@ footer{padding:38px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 <div class="eyebrow">The Method</div>
 <h2>The VPART™ Method</h2>
 <p class="lead">Vigilance. Pause. Assess. Reframe. Terrain Talk.</p>
-<p>Five moves, in sequence, that change how leadership hears you in the room.</p>
+<p>I don't just coach. I install systems and structure. Five moves, in sequence, that change how leadership hears you in the room.</p>
 <div class="vpart">
 <div class="vcard"><div class="letter">V</div><h3>Vigilance</h3><p>Stay alert. Read the room, the people and the unspoken agenda before you speak.</p></div>
 <div class="vcard"><div class="letter">P</div><h3>Pause</h3><p>Do not react. Pause. Directors are not rushed, defensive or triggered.</p></div>
@@ -126,22 +155,36 @@ footer{padding:38px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 <div class="eyebrow">The Program</div>
 <h2>Director-Ready in 6 Months. Director in 12.</h2>
 <div class="cards2">
-<div class="card">
-<div class="num">6</div>
-<h3>First 6 Months</h3>
-<p class="lead">You will be ready for a Director role.</p>
-<p>Through the VPART™ Method and daily protocol, you become the voice leadership trusts in the room.</p>
-</div>
-<div class="card">
-<div class="num">12</div>
-<h3>Then, The Role</h3>
-<p class="lead">In your current company, or in another company.</p>
-<p>From then onwards, I will make sure you get it. I stay with you till you are in the Director role.</p>
-</div>
+<div class="card"><div class="num">6</div><h3>First 6 Months</h3><p class="lead">You will be ready for a Director role.</p><p>Through the VPART™ Method and daily protocol, you become the voice leadership trusts in the room.</p></div>
+<div class="card"><div class="num">12</div><h3>Then, The Role</h3><p class="lead">In your current company, or in another company.</p><p>From then onwards, I will make sure you get it. I stay with you till you are in the Director role.</p></div>
 </div>
 <div class="panel center">
-<p class="lead">6 months to become Director-ready. 12 months to become Director.</p>
+<h3>My Guarantee</h3>
+<p class="lead">If in 6 months you don't get the result, I will work with you till you get it.</p>
+<p>No extra fee. We keep working until you get the result we agreed on.</p>
 <a class="btn" href="https://rzp.io/rzp/IpNqhZH">Start With The Strategy Call</a>
+</div>
+</div>
+</section>
+
+<section id="results">
+<div class="wrap">
+<div class="center">
+<div class="eyebrow">Results</div>
+<h2>Senior Managers. Real rooms. Director outcomes.</h2>
+<p class="lead">72 reviews on Noomii · 24 verified · 4.99 rating</p>
+</div>
+<div class="cards2">
+<div class="card"><div class="stars">★★★★★</div><p>"His method of coaching is quite unique... it gives results. He has a unique knack of finding the root cause."</p><div class="tname">Devavyas</div><div class="tmeta">Abu Dhabi</div><span class="verified">Verified on Noomii</span></div>
+<div class="card"><div class="stars">★★★★★</div><p>"When my job was at risk and I had no clarity, Rajesh supported me to get facts straight and communicate without defensiveness. I retained my position."</p><div class="tname">Anonymous</div><div class="tmeta">IT Professional, GCC</div><span class="verified">Verified on Noomii</span></div>
+<div class="card"><div class="stars">★★★★★</div><p>"More like a Defence Training Academy making officers out of rookies with tough love and discipline. The next level happened because I became ready with him."</p><div class="tname">Devavyas</div><div class="tmeta">Abu Dhabi</div><span class="verified">Verified on Noomii</span></div>
+<div class="card"><div class="stars">★★★★★</div><p>"I was a Senior Manager. For months I was being singled out and humiliated in meetings. It was affecting my confidence, my work, and my peace at home."</p><div class="tname">Anonymous</div><div class="tmeta">Senior Manager, Dubai</div><span class="verified">Verified on Noomii</span></div>
+<div class="card"><div class="stars">★★★★★</div><p>"An amazing experience and one of a kind... I was a rampant self-sabotager, now he shifted my mindset to that of an achiever in business."</p><div class="tname">Mike Stuart</div><div class="tmeta">Entrepreneur</div><span class="verified">Verified on Noomii</span></div>
+<div class="card"><div class="stars">★★★★★</div><p>"Your years of experience, empathy and wisdom in getting to the root of the matter played a pivotal role. What I never thought could happen, happened."</p><div class="tname">MF</div><div class="tmeta">Client</div><span class="verified">Verified on Noomii</span></div>
+</div>
+<div class="center">
+<p><a href="https://www.noomii.com/users/rajesh-h" target="_blank" rel="noopener"><strong>Read all 24 verified reviews on Noomii →</strong></a></p>
+<a class="btn" href="https://rzp.io/rzp/IpNqhZH">Pay ₹3,000 &amp; Book My Call</a>
 </div>
 </div>
 </section>
@@ -149,50 +192,26 @@ footer{padding:38px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 <section id="call">
 <div class="wrap">
 <div class="eyebrow">Director Strategy Call</div>
-<h2>In 60 minutes, we will get clear on:</h2>
+<h2>The first call is a working session, not a sales pitch.</h2>
 <div class="cards">
 <div class="card"><div class="num">01</div><h3>Why you were passed over</h3><p>The real perception gap leadership has about you, not the polite feedback you were given.</p></div>
 <div class="card"><div class="num">02</div><h3>Where your VPART™ breaks</h3><p>Which step you skip in the room, and how it costs you trust.</p></div>
-<div class="card"><div class="num">03</div><h3>Your next 90 days</h3><p>A clear action plan for visibility, influence and promotion readiness.</p></div>
+<div class="card"><div class="num">03</div><h3>Your next 90 days</h3><p>A clear action plan. If I can help, I outline the program. If not, I tell you plainly.</p></div>
 </div>
 <div class="center" style="margin-top:40px">
 <a class="btn" href="https://rzp.io/rzp/IpNqhZH">Pay ₹3,000 &amp; Book My Call</a>
-<div class="micro">Secure payment via Razorpay</div>
+<div class="micro">60 minutes · Zoom · Secure payment via Razorpay · Booking link after payment</div>
 </div>
 </div>
 </section>
 
 <section>
-<div class="wrap narrow">
-<div class="eyebrow">How It Works</div>
-<h2>Simple. Private. Direct.</h2>
-<div class="panel">
-<ol>
-<li>Click the payment button and pay ₹3,000 securely via Razorpay.</li>
-<li>After payment, book your date and time.</li>
-<li>You will receive the Zoom link by email.</li>
-<li>We meet for 60 minutes and build your plan.</li>
-</ol>
-<a class="btn" href="https://rzp.io/rzp/IpNqhZH">Pay ₹3,000 &amp; Book My Call</a>
+<div class="wrap">
+<h2 class="center">This is selective for a reason.</h2>
+<div class="cards2">
+<div class="card"><h3>This is for you if:</h3><ul><li>You are a Senior Manager aiming for Director in the next 12 months.</li><li>You are strong on delivery and frustrated at being overlooked.</li><li>You will rehearse difficult conversations and be challenged directly.</li><li>You can invest at a premium level if we confirm fit.</li></ul></div>
+<div class="card"><h3>This is not for you if:</h3><ul><li>You want free advice or a generic leadership course.</li><li>You will not have the conversation you have been avoiding.</li><li>You need employer approval before exploring fit.</li><li>You will not do the daily work.</li></ul></div>
 </div>
-</div>
-</section>
-
-<section>
-<div class="wrap narrow">
-<div class="eyebrow">Who This Is For</div>
-<h2>This call is for you if:</h2>
-<ul>
-<li>You are a Senior Manager aiming for Director in the next 12 months.</li>
-<li>You have been passed over, or you fear you will be.</li>
-<li>You are strong at delivery but not yet seen as leadership material.</li>
-<li>You are willing to do the daily work, not just collect advice.</li>
-</ul>
-<h3 style="margin-top:32px">This is not for you if:</h3>
-<ul>
-<li>You want a shortcut without changing how you show up.</li>
-<li>You will not do the work between sessions.</li>
-</ul>
 </div>
 </section>
 
@@ -203,6 +222,7 @@ footer{padding:38px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 <div class="eyebrow">About</div>
 <h2>Hi, I'm Rajesh Hari.</h2>
 <p>I help passed-over Senior Managers become Directors in 12 months through the VPART™ Method, becoming the voice leadership trusts in the room.</p>
+<p>B.Tech, IIT-Varanasi. Ex-VP, Accenture. Guiding Star Award. Author, <em>Aspire: The Will to Victory</em>.</p>
 <p>Promotion at this level is not about working harder. It is about trust, presence, and how you are perceived in rooms where decisions are made.</p>
 <a class="btn" href="https://rzp.io/rzp/IpNqhZH">Book My Strategy Call</a>
 </div>
@@ -212,10 +232,12 @@ footer{padding:38px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 <section id="faq">
 <div class="wrap narrow">
 <div class="eyebrow">FAQ</div>
-<h2>Questions</h2>
-<h3>How long is the call?</h3><p>60 minutes, private 1:1 on Zoom.</p>
-<h3>What happens after payment?</h3><p>You will be taken to book your date and time. The Zoom link will come by email from Calendly.</p>
+<h2>Questions serious candidates ask</h2>
+<h3>Why is the first call paid?</h3><p>Because this is a diagnostic working session, not a free discovery chat.</p>
+<h3>How do I book?</h3><p>Click any booking button, pay ₹3,000 on Razorpay, then book your date and time. Zoom link comes by email.</p>
 <h3>Is it 6 months or 12 months?</h3><p>In 6 months, you will be ready for a Director role. From then onwards, you will get to a role in your current company or in another company, and I will make sure you get it.</p>
+<h3>What if I don't get the result in 6 months?</h3><p>Then I will work with you till you get it, at no extra fee.</p>
+<h3>Will my employer know?</h3><p>No. Our work is confidential.</p>
 <h3>What if I have a problem booking?</h3><p>Email <a href="mailto:rajeshaha@rajeshaha.com">rajeshaha@rajeshaha.com</a> with your payment screenshot.</p>
 </div>
 </section>
@@ -223,15 +245,20 @@ footer{padding:38px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 <section>
 <div class="wrap narrow center">
 <div class="panel">
-<div class="eyebrow">Director Strategy Call</div>
-<h2>Ready to be seen as Director material?</h2>
-<p class="lead">Book your private 1-hour consultancy call now.</p>
+<h2>The Director chair will go to someone.</h2>
+<p class="lead">Make sure the room has heard you claim it.</p>
+<p><strong style="color:#fff">Rajesh Hari</strong><br>Executive Coach | Ex-VP, Accenture | Author, <em>Aspire</em></p>
 <a class="btn" href="https://rzp.io/rzp/IpNqhZH">Pay ₹3,000 &amp; Book My Call</a>
 <div class="micro">60 minutes · Zoom · Secure payment via Razorpay</div>
 </div>
 </div>
 </section>
 
-<footer><div class="wrap">© Rajesh Hari · VPART™ Method · <a href="mailto:rajeshaha@rajeshaha.com">rajeshaha@rajeshaha.com</a></div></footer>
+<footer>
+<div class="wrap">
+Rajesh Hari | <a href="mailto:rajeshaha@rajeshaha.com">rajeshaha@rajeshaha.com</a> | <a href="https://www.linkedin.com/in/rajeshaha" target="_blank" rel="noopener">LinkedIn</a><br>
+© Rajesh Hari · VPART™ Method. All rights reserved.
+</div>
+</footer>
 </body>
 </html>
