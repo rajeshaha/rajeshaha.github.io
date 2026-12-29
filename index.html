@@ -8,140 +8,314 @@
 <meta property="og:title" content="Rajesh Hari | Senior Manager to Director Coaching">
 <meta property="og:description" content="I help Senior Managers bypassed for Director get promoted in 12 months by becoming the voice leadership trusts in the room.">
 <style>
-:root{--ink:#111827;--muted:#5b6472;--bg:#fffdf8;--soft:#f5f1e8;--accent:#b45309;--accent2:#92400e;--line:#e7e0d2}
+:root{
+  --bg:#071426;
+  --bg2:#0a1e3a;
+  --card:#102a4d;
+  --card2:#132f55;
+  --line:#1e3a5f;
+  --ink:#ffffff;
+  --text:#dbeafe;
+  --muted:#9fb3c8;
+  --accent:#2f7bff;
+  --accent2:#1d5fd1;
+  --gold:#f5b84c;
+}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px}
-a{color:inherit}
+body{
+  font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+  color:var(--text);
+  line-height:1.65;
+  font-size:17px;
+  background:
+    radial-gradient(900px 500px at 85% 0%, #16407c 0%, transparent 60%),
+    radial-gradient(700px 500px at 0% 35%, #12325e 0%, transparent 55%),
+    linear-gradient(180deg,var(--bg2) 0%,var(--bg) 45%,#050f1f 100%);
+  background-attachment:fixed;
+}
+a{color:#7db4ff}
 .wrap{max-width:1160px;margin:auto;padding:0 22px}
-.narrow{max-width:760px;margin:auto}
-header{position:sticky;top:0;z-index:50;background:rgba(255,253,248,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.narrow{max-width:780px;margin:auto}
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(7,20,38,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
 .nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:16px}
-.logo{font-family:Georgia,serif;font-size:24px;font-weight:700;text-decoration:none}
+.logo{font-family:Georgia,serif;font-size:24px;font-weight:700;color:#fff;text-decoration:none}
 .links{display:flex;gap:26px;align-items:center}
 .links a{text-decoration:none;color:var(--muted);font-size:15px}
-.btn{display:inline-block;background:var(--accent);color:#fff!important;text-decoration:none;padding:15px 26px;border-radius:999px;font-weight:700;text-align:center;transition:.2s;border:0;cursor:pointer}
-.btn:hover{background:var(--accent2);transform:translateY(-1px)}
-.btn.small{padding:11px 18px;font-size:15px}
-.micro{font-size:14px;color:var(--muted);margin-top:12px}
-section{padding:86px 0}
-.soft{background:var(--soft)}
-.eyebrow{letter-spacing:.16em;font-size:13px;font-weight:800;color:var(--accent);text-transform:uppercase;margin-bottom:18px}
-h1,h2{font-family:Georgia,serif;line-height:1.12;letter-spacing:-.02em}
-h1{font-size:clamp(40px,6vw,68px);margin-bottom:24px}
-h2{font-size:clamp(32px,4.5vw,48px);margin-bottom:24px}
-h3{font-size:21px;margin-bottom:10px}
-p{margin-bottom:18px;color:#2b3340}
-.lead{font-size:21px;color:var(--muted)}
-.hero{padding:76px 0 86px}
-.grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
-video{width:100%;border-radius:18px;background:#000;box-shadow:0 24px 60px rgba(0,0,0,.18)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
-.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px}
-ul,ol{margin:0 0 20px 22px}
+.links a:hover{color:#fff}
+.btn{
+  display:inline-block;background:var(--accent);color:#fff!important;
+  text-decoration:none;padding:16px 30px;border-radius:12px;
+  font-weight:800;text-align:center;
+  box-shadow:0 12px 32px rgba(47,123,255,.35);
+  transition:.2s;
+}
+.btn:hover{background:var(--accent2);transform:translateY(-2px)}
+.btn.small{padding:11px 18px;font-size:15px;border-radius:10px}
+.micro{font-size:14px;color:var(--muted);margin-top:14px}
+section{padding:92px 0}
+.eyebrow{
+  letter-spacing:.16em;font-size:13px;font-weight:800;
+  color:#7db4ff;text-transform:uppercase;margin-bottom:18px;
+}
+h1,h2{font-family:Georgia,serif;color:#fff;line-height:1.12;letter-spacing:-.02em}
+h1{font-size:clamp(42px,6vw,70px);margin-bottom:24px}
+h2{font-size:clamp(34px,4.5vw,50px);margin-bottom:24px}
+h3{color:#fff;font-size:22px;margin-bottom:10px}
+p{margin-bottom:18px}
+.lead{font-size:21px;color:var(--text)}
+.hero{padding:82px 0 92px}
+.grid{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center}
+video{
+  width:100%;border-radius:18px;background:#000;display:block;
+  border:1px solid var(--line);
+  box-shadow:0 28px 70px rgba(0,0,0,.45);
+}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:38px}
+.card{
+  background:linear-gradient(180deg,var(--card2),var(--card));
+  border:1px solid var(--line);border-radius:18px;padding:30px;
+}
+.card .num{font-size:38px;font-family:Georgia,serif;color:var(--gold);margin-bottom:14px}
+ul,ol{margin:0 0 22px 22px}
 li{margin-bottom:12px}
-.about{display:grid;grid-template-columns:.85fr 1.15fr;gap:52px;align-items:center}
-.about img{width:100%;border-radius:18px;display:block}
+.panel{
+  background:linear-gradient(180deg,var(--card2),var(--card));
+  border:1px solid var(--line);border-radius:20px;padding:40px;
+}
+.vpart{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:38px}
+.vcard{
+  background:linear-gradient(180deg,#173a68,var(--card));
+  border:1px solid #28508a;border-radius:18px;padding:26px 20px;text-align:center;
+}
+.vcard .letter{
+  width:58px;height:58px;margin:0 auto 16px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  background:var(--accent);color:#fff;
+  font-family:Georgia,serif;font-size:28px;font-weight:700;
+  box-shadow:0 10px 26px rgba(47,123,255,.4);
+}
+.vcard p{font-size:15px;color:var(--muted);margin:0}
+.about{display:grid;grid-template-columns:.85fr 1.15fr;gap:54px;align-items:center}
+.about img{width:100%;border-radius:18px;display:block;border:1px solid var(--line)}
 .center{text-align:center}
-footer{padding:36px 0;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
-@media(max-width:820px){.grid,.about,.cards{grid-template-columns:1fr}.links a:not(.btn){display:none}section{padding:62px 0}.btn{width:100%}.btn.small{width:auto}}
+.gold{color:var(--gold)}
+footer{padding:38px 0;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media(max-width:900px){
+  .vpart{grid-template-columns:1fr 1fr}
+  .cards{grid-template-columns:1fr}
+}
+@media(max-width:820px){
+  .grid,.about{grid-template-columns:1fr}
+  .links a:not(.btn){display:none}
+  section{padding:64px 0}
+  .btn{width:100%}
+  .btn.small{width:auto}
+  .panel{padding:28px}
+}
+@media(max-width:520px){.vpart{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 
 <header>
-<div class="wrap nav">
-<a class="logo" href="#">Rajesh Hari</a>
-<nav class="links">
-<a href="#call">The Call</a>
-<a href="#about">About</a>
-<a href="#faq">FAQ</a>
-<a class="btn small" href="https://rzp.io/rzp/IpNqhZH">Book Call - ₹3,000</a>
-</nav>
-</div>
+  <div class="wrap nav">
+    <a class="logo" href="#">Rajesh Hari</a>
+    <nav class="links">
+      <a href="#problem">The Problem</a>
+      <a href="#vpart">VPART™ Method</a>
+      <a href="#call">The Call</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn small" href="https://rzp.io/rzp/IpNqhZH">Book Call - ₹3,000</a>
+    </nav>
+  </div>
 </header>
 
 <section class="hero">
-<div class="wrap grid">
-<div>
-<div class="eyebrow">For Senior Managers Bypassed For Director</div>
-<h1>Become the voice leadership trusts in the room.</h1>
-<p class="lead">I help Senior Managers bypassed for Director get promoted in 12 months by becoming the voice leadership trusts in the room.</p>
-<p>Through the Director Strategy Call, we will identify exactly what is blocking your promotion and what to change first.</p>
-<a class="btn" href="https://rzp.io/rzp/IpNqhZH">Pay ₹3,000 &amp; Book My Call</a>
-<div class="micro">60 minutes · Zoom · Private 1:1 consultancy</div>
-</div>
-<div>
-<video controls playsinline poster="Rajesh.png">
-<source src="vsl.mp4" type="video/mp4">
-</video>
-</div>
-</div>
+  <div class="wrap grid">
+    <div>
+      <div class="eyebrow">For Senior Managers Bypassed For Director</div>
+      <h1>Become the voice leadership <span class="gold">trusts</span> in the room.</h1>
+      <p class="lead">I help Senior Managers bypassed for Director get promoted in 12 months by becoming the voice leadership trusts in the room.</p>
+      <p>Through the Director Strategy Call, we will identify exactly what is blocking your promotion, and what you must change first.</p>
+      <a class="btn" href="https://rzp.io/rzp/IpNqhZH">Pay ₹3,000 &amp; Book My Call</a>
+      <div class="micro">60 minutes · Zoom · Private 1:1 consultancy</div>
+    </div>
+    <div>
+      <video controls playsinline poster="Rajesh.png">
+        <source src="vsl.mp4" type="video/mp4">
+      </video>
+      <div class="micro center">Watch this first. Then book your call.</div>
+    </div>
+  </div>
 </section>
 
-<section class="soft" id="call">
-<div class="wrap">
-<div class="eyebrow">Director Strategy Call</div>
-<h2>In 60 minutes, we will get clear on:</h2>
-<div class="cards">
-<div class="card"><h3>1. Why you were bypassed</h3><p>The real perception gap leadership has about you, not the polite feedback you were given.</p></div>
-<div class="card"><h3>2. What Director-level looks like</h3><p>How to speak, decide and show up so leadership sees you at the next level.</p></div>
-<div class="card"><h3>3. Your next 90 days</h3><p>A clear action plan for visibility, influence and promotion readiness.</p></div>
-</div>
-</div>
+<section id="problem">
+  <div class="wrap narrow">
+    <div class="eyebrow">The Real Problem</div>
+    <h2>You are not bypassed because of your work.</h2>
+    <p class="lead">Your delivery is strong. Your team respects you. Your results speak.</p>
+    <p>But in the room where promotion decisions are made, leadership does not yet see a Director. They see a dependable Senior Manager who executes well.</p>
+    <p>That perception gap is the problem. And perception does not change by working harder, staying later, or taking on more.</p>
+    <p>It changes when you learn to think, speak and show up the way Directors do, before you get the title.</p>
+  </div>
+</section>
+
+<section id="vpart">
+  <div class="wrap">
+    <div class="eyebrow">The Method</div>
+    <h2>The VPART™ Method</h2>
+    <p class="lead narrow" style="margin:0">Five shifts that move you from trusted executor to trusted voice. This is the work we will map to your exact situation on the call.</p>
+
+    <div class="vpart">
+      <div class="vcard">
+        <div class="letter">V</div>
+        <h3>Vigilance</h3>
+        <p>Read the room, the politics and the unspoken agenda before you speak.</p>
+      </div>
+      <div class="vcard">
+        <div class="letter">P</div>
+        <h3>P&amp;L Thinking</h3>
+        <p>Stop talking tasks. Start talking business impact, money and trade-offs.</p>
+      </div>
+      <div class="vcard">
+        <div class="letter">A</div>
+        <h3>Authority Voice</h3>
+        <p>Speak with clarity and conviction so leadership listens and remembers.</p>
+      </div>
+      <div class="vcard">
+        <div class="letter">R</div>
+        <h3>Relationships Upwards</h3>
+        <p>Build trust with the leaders who will speak for you when you are not in the room.</p>
+      </div>
+      <div class="vcard">
+        <div class="letter">T</div>
+        <h3>Terrain Talk</h3>
+        <p>Own your terrain. Present your area like a Director who already runs it.</p>
+      </div>
+    </div>
+
+    <div class="panel" style="margin-top:28px">
+      <h3>The VPART™ Daily Protocol</h3>
+      <p>Promotion is not an event. It is a daily practice. Inside, we build your protocol in 3 focused blocks: Vigilance review, Terrain Talk rehearsal, and P&amp;L thinking.</p>
+      <p style="margin:0">Small daily reps. Director-level presence. Compounded over 12 months.</p>
+    </div>
+  </div>
+</section>
+
+<section id="call">
+  <div class="wrap">
+    <div class="eyebrow">Director Strategy Call</div>
+    <h2>In 60 minutes, we will get clear on:</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="num">01</div>
+        <h3>Why you were bypassed</h3>
+        <p>The real perception gap leadership has about you, not the polite feedback you were given.</p>
+      </div>
+      <div class="card">
+        <div class="num">02</div>
+        <h3>Your weakest VPART™ pillar</h3>
+        <p>Which of the five shifts is costing you the promotion right now.</p>
+      </div>
+      <div class="card">
+        <div class="num">03</div>
+        <h3>Your next 90 days</h3>
+        <p>A clear action plan for visibility, influence and promotion readiness.</p>
+      </div>
+    </div>
+    <div class="center" style="margin-top:40px">
+      <a class="btn" href="https://rzp.io/rzp/IpNqhZH">Pay ₹3,000 &amp; Book My Call</a>
+      <div class="micro">Secure payment via Razorpay</div>
+    </div>
+  </div>
 </section>
 
 <section>
-<div class="wrap narrow">
-<div class="eyebrow">How It Works</div>
-<h2>Simple. Private. Direct.</h2>
-<ol>
-<li>Click the payment button and pay ₹3,000 securely via Razorpay.</li>
-<li>After payment, book your date and time.</li>
-<li>You will receive the Zoom link by email.</li>
-<li>We meet for 60 minutes and build your plan.</li>
-</ol>
-<a class="btn" href="https://rzp.io/rzp/IpNqhZH">Pay ₹3,000 &amp; Book My Call</a>
-</div>
+  <div class="wrap narrow">
+    <div class="eyebrow">How It Works</div>
+    <h2>Simple. Private. Direct.</h2>
+    <div class="panel">
+      <ol>
+        <li>Click the payment button and pay ₹3,000 securely via Razorpay.</li>
+        <li>After payment, book your date and time.</li>
+        <li>You will receive the Zoom link by email.</li>
+        <li>We meet for 60 minutes and build your plan.</li>
+      </ol>
+      <a class="btn" href="https://rzp.io/rzp/IpNqhZH">Pay ₹3,000 &amp; Book My Call</a>
+    </div>
+  </div>
 </section>
 
-<section class="soft" id="about">
-<div class="wrap about">
-<img src="Rajesh.png" alt="Rajesh Hari">
-<div>
-<div class="eyebrow">About</div>
-<h2>Hi, I'm Rajesh Hari.</h2>
-<p>I work with Senior Managers who are excellent at delivery, but are not yet seen as Director material by leadership.</p>
-<p>Promotion at this level is not about working harder. It is about trust, presence and how you are perceived in rooms where decisions are made.</p>
-<a class="btn" href="https://rzp.io/rzp/IpNqhZH">Book My Strategy Call</a>
-</div>
-</div>
+<section>
+  <div class="wrap narrow">
+    <div class="eyebrow">Who This Is For</div>
+    <h2>This call is for you if:</h2>
+    <ul>
+      <li>You are a Senior Manager aiming for Director in the next 12 months.</li>
+      <li>You have been bypassed, or you fear you will be.</li>
+      <li>You are strong at delivery but not yet seen as leadership material.</li>
+      <li>You are willing to do the daily work, not just collect advice.</li>
+    </ul>
+    <h3 style="margin-top:32px">This is not for you if:</h3>
+    <ul>
+      <li>You want a shortcut without changing how you show up.</li>
+      <li>You will not do the work between sessions.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <img src="Rajesh.png" alt="Rajesh Hari">
+    <div>
+      <div class="eyebrow">About</div>
+      <h2>Hi, I'm Rajesh Hari.</h2>
+      <p>I work with Senior Managers who are excellent at delivery, but are not yet seen as Director material by leadership.</p>
+      <p>Promotion at this level is not about working harder. It is about trust, presence, and how you are perceived in rooms where decisions are made.</p>
+      <p>That is why I built the VPART™ Method: to make that shift practical, daily and measurable.</p>
+      <a class="btn" href="https://rzp.io/rzp/IpNqhZH">Book My Strategy Call</a>
+    </div>
+  </div>
 </section>
 
 <section id="faq">
-<div class="wrap narrow">
-<div class="eyebrow">FAQ</div>
-<h2>Questions</h2>
-<h3>How long is the call?</h3>
-<p>60 minutes, private 1:1 on Zoom.</p>
-<h3>What happens after payment?</h3>
-<p>You will be taken to book your date and time. The Zoom link will come by email.</p>
-<h3>What if I have a problem booking?</h3>
-<p>Email <a href="mailto:rajeshaha@rajeshaha.com">rajeshaha@rajeshaha.com</a> with your payment screenshot.</p>
-</div>
+  <div class="wrap narrow">
+    <div class="eyebrow">FAQ</div>
+    <h2>Questions</h2>
+    <h3>How long is the call?</h3>
+    <p>60 minutes, private 1:1 on Zoom.</p>
+    <h3>What happens after payment?</h3>
+    <p>You will be taken to book your date and time. The Zoom link will come by email from Calendly.</p>
+    <h3>Is this coaching or consultancy?</h3>
+    <p>It is a private consultancy call. Direct diagnosis, direct plan. No fluff.</p>
+    <h3>What if I have a problem booking?</h3>
+    <p>Email <a href="mailto:rajeshaha@rajeshaha.com">rajeshaha@rajeshaha.com</a> with your payment screenshot.</p>
+  </div>
 </section>
 
-<section class="soft">
-<div class="wrap narrow center">
-<h2>Ready to be seen as Director material?</h2>
-<p class="lead">Book your private Director Strategy Call now.</p>
-<a class="btn" href="https://rzp.io/rzp/IpNqhZH">Pay ₹3,000 &amp; Book My Call</a>
-<div class="micro">Secure payment via Razorpay</div>
-</div>
+<section>
+  <div class="wrap narrow center">
+    <div class="panel">
+      <div class="eyebrow">Director Strategy Call</div>
+      <h2>Ready to be seen as Director material?</h2>
+      <p class="lead">Book your private 1-hour consultancy call now.</p>
+      <a class="btn" href="https://rzp.io/rzp/IpNqhZH">Pay ₹3,000 &amp; Book My Call</a>
+      <div class="micro">60 minutes · Zoom · Secure payment via Razorpay</div>
+    </div>
+  </div>
 </section>
 
 <footer>
-<div class="wrap">© Rajesh Hari · <a href="mailto:rajeshaha@rajeshaha.com">rajeshaha@rajeshaha.com</a></div>
+  <div class="wrap">
+    © Rajesh Hari · VPART™ Method · <a href="mailto:rajeshaha@rajeshaha.com">rajeshaha@rajeshaha.com</a>
+  </div>
 </footer>
 
 </body>
