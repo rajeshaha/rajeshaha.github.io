@@ -207,6 +207,40 @@ footer{padding:38px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 <footer><div class="wrap">Rajesh Hari | <a href="mailto:rajeshaha@rajeshaha.com">rajeshaha@rajeshaha.com</a> | <a href="https://www.linkedin.com/in/rajeshaha" target="_blank">LinkedIn</a><br>© Rajesh Hari · VPART™ Method</div></footer>
 
 <script>
+  <script>
+const T=[
+["His method of coaching is quite unique and hard to put a pattern but it gives results.","Devavyas","Abu Dhabi"],
+["Has a unique knack of finding the root cause and I just admit YES.","Devavyas","Abu Dhabi"],
+["When my job was at risk and I had no clarity, Rajesh supported me to get facts straight.","Anonymous","IT Professional, GCC"],
+["Communicate without defensiveness. I retained my position.","Anonymous","IT Professional, GCC"],
+["An amazing experience and one of a kind with Rajesh Hari on his approach, diagnosis and coaching.","Mike Stuart","Entrepreneur"],
+["I was a rampant self-sabotager but now he shifted my mindset to that of an achiever in business.","Mike Stuart","Entrepreneur"],
+["Your years of experience, empathy and wisdom in getting to the root of the matter played a pivotal role.","MF","Client"],
+["What I never thought could happen, happened.","MF","Client"],
+["I was hesitant to seek coaching and approached my session with Rajesh as a last resort.","Tom Mathews","VP"],
+["I was completely proven wrong.","Tom Mathews","VP"],
+["It was a delight to be coached by Rajesh.","Ashti Wadekar","Client"],
+["He listened 90% of the time, asked me questions and made me comfortable.","Ashti Wadekar","Client"],
+
+["More like a Defence Training Academy making officers out of rookies with tough love and discipline.","Devavyas","Abu Dhabi"],
+["The next level happened because I became ready with him.","Devavyas","Abu Dhabi"],
+["On bad days the encouragement and examples he gives were ultimate.","Devavyas","Abu Dhabi"],
+["On good days he goads you to do greater.","Devavyas","Abu Dhabi"],
+["I was a Senior Manager. For months I was being singled out and humiliated in meetings.","Anonymous","Senior Manager, Dubai"],
+["It was affecting my confidence, my work, and my peace at home.","Anonymous","Senior Manager, Dubai"],
+["I feel very liberated with your diagnosis and coaching.","MF","Client"],
+["Grateful for this. Wishing you continued success.","MF","Client"],
+["I had ordeals in my life which were not getting resolved and had lost peace completely.","Ashti Wadekar","Client"],
+["I am free of my 6 year ordeal now.","Ashti Wadekar","Client"],
+["He understood and assessed my situation with patience, empathy and maturity.","Vaibhav Singh","Client"],
+["In Rajesh Ji, I have definitely found a trustworthy mentor for life.","Vaibhav Singh","Client"]
+];
+function card(t){return `<div class="tcard"><div class="stars">★★★★★</div><p>"${t[0]}"</p><div class="tname">${t[1]}</div><div class="tmeta">${t[2]}</div><span class="verified">Verified on Noomii</span></div>`}
+const row1=T.slice(0,12);
+const row2=T.slice(12,24);
+document.getElementById('track1').innerHTML=[...row1,...row1].map(card).join('');
+document.getElementById('track2').innerHTML=[...row2,...row2].map(card).join('');
+</script>
 const T=[
 ["His method of coaching is quite unique... it gives results. He has a unique knack of finding the root cause.","Devavyas","Abu Dhabi"],
 ["When my job was at risk and I had no clarity, Rajesh supported me to get facts straight and communicate without defensiveness. I retained my position.","Anonymous","IT Professional, GCC"],
