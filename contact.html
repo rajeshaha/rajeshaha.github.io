@@ -24,8 +24,8 @@ table{width:100%;border-collapse:collapse;background:var(--card);margin-top:30px
 .letter{width:58px;height:58px;margin:0 auto 16px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--accent);color:#fff;font-family:Georgia,serif;font-size:28px;font-weight:700}.vcard p{font-size:15px;color:var(--muted);margin:0}
 .about{display:grid;grid-template-columns:.85fr 1.15fr;gap:54px;align-items:center}.about img{width:100%;border-radius:18px;border:1px solid var(--line)}.center{text-align:center}.gold{color:var(--gold)}
 footer{padding:38px 0;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
-.marquee{overflow:hidden;margin-top:22px;width:100%}.track{display:flex;gap:20px;width:max-content;animation:rightToLeft 80s linear infinite}.track.left-to-right{animation:leftToRight 85s linear infinite}.marquee:hover .track{animation-play-state:paused}
-@keyframes rightToLeft{from{transform:translateX(0)}to{transform:translateX(-50%)}}@keyframes leftToRight{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+.marquee{overflow:hidden;margin-top:22px;width:100%}.track{display:flex;gap:20px;width:max-content;animation:rightToLeft 80s linear infinite}.track.left-to-right{animation:rightToLeft 85s linear infinite reverse}.marquee:hover .track{animation-play-state:paused}
+@keyframes rightToLeft{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .tcard{width:360px;flex:0 0 360px;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:18px;padding:26px;color:var(--gold)}
 .tcard p{color:var(--text);margin:12px 0}.tcard b{color:#fff}.tcard small{color:var(--muted);display:block}.tcard span{display:inline-block;background:#064e3b;color:#a7f3d0;font-size:12px;font-weight:800;padding:4px 9px;border-radius:999px;margin-top:12px}
 details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin-bottom:14px}summary{color:#fff;font-weight:800;cursor:pointer}
@@ -68,7 +68,6 @@ details{background:var(--card);border:1px solid var(--line);border-radius:14px;p
 <a class="btn" href="https://rzp.io/rzp/IpNqhZH">Start With The Strategy Call</a></div></div></section>
 <section id="results"><div class="wrap center"><div class="eyebrow">Results</div><h2>Senior Managers. Real rooms. Director outcomes.</h2>
 <p class="lead">72 reviews on Noomii · 24 verified · 4.99 rating</p></div>
-<!-- MARQUEE 1: 12 RIGHT TO LEFT -->
 <div class="marquee"><div class="track">
 <div class="tcard">★★★★★<p>"His method of coaching is quite unique and hard to put a pattern but it gives results."</p><b>Devavyas</b><small>Abu Dhabi</small><span>Verified on Noomii</span></div>
 <div class="tcard">★★★★★<p>"Has a unique knack of finding the root cause and I just admit YES."</p><b>Devavyas</b><small>Abu Dhabi</small><span>Verified on Noomii</span></div>
@@ -83,7 +82,6 @@ details{background:var(--card);border:1px solid var(--line);border-radius:14px;p
 <div class="tcard">★★★★★<p>"It was a delight to be coached by Rajesh."</p><b>Ashti Wadekar</b><small>Client</small><span>Verified on Noomii</span></div>
 <div class="tcard">★★★★★<p>"He listened 90% of the time, asked me questions and made me comfortable."</p><b>Ashti Wadekar</b><small>Client</small><span>Verified on Noomii</span></div>
 </div></div>
-<!-- MARQUEE 2: 12 LEFT TO RIGHT -->
 <div class="marquee"><div class="track left-to-right">
 <div class="tcard">★★★★★<p>"He listened 90% of the time, asked me questions and made me comfortable."</p><b>Ashti Wadekar</b><small>Client</small><span>Verified on Noomii</span></div>
 <div class="tcard">★★★★★<p>"It was a delight to be coached by Rajesh."</p><b>Ashti Wadekar</b><small>Client</small><span>Verified on Noomii</span></div>
